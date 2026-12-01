@@ -158,7 +158,7 @@ module.exports = {
     'nt-demas': 'Demas, a man on a road looking back over his shoulder toward a city',
     'nt-rich-young-man': 'a rich young man in fine robes walking away sorrowfully',
     'nt-bartimaeus': 'Bartimaeus, a blind beggar casting off his cloak by a Jericho roadside',
-    'nt-bleeding-woman': 'a woman reaching out to touch the edge of a cloak in a crowd',
+    'nt-bleeding-woman': 'a woman reaching out to touch the edge of a cloak in a crowd, only the hem of the cloak visible at the frame edge, the wearer not shown',
     'nt-centurion-capernaum': 'a Roman centurion in Capernaum, humble and earnest',
     'nt-syrophoenician-woman': 'a Syrophoenician mother kneeling earnestly',
     'nt-lazarus': 'Lazarus of Bethany, a man in linen wrappings stepping into light from a tomb',
