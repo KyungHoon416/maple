@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-01T00:18:18.942Z",
+  "ranAt": "2026-12-02T00:18:54.917Z",
   "browser": "Playwright Chromium (headless)",
   "passed": 85,
   "failed": 0,
@@ -137,7 +137,7 @@
     {
       "name": "opt-in saves only slug, start date and checked days",
       "ok": true,
-      "detail": "{\"ot-jehoshaphat-e2\":{\"startedAt\":\"2026-12-01\",\"checked\":[1]}}"
+      "detail": "{\"ot-jehoshaphat-e2\":{\"startedAt\":\"2026-12-02\",\"checked\":[1]}}"
     },
     {
       "name": "saved progress survives reload, today highlighted",
@@ -227,7 +227,7 @@
     {
       "name": "no requests outside fonts/cdnjs, none carry answers",
       "ok": true,
-      "detail": "218 external requests, bad=0"
+      "detail": "222 external requests, bad=0"
     },
     {
       "name": "no page errors",

@@ -97,8 +97,8 @@ module.exports = {
     'ot-deborah': 'Deborah, a wise Israelite woman judge seated under a palm tree',
     'ot-caleb': 'Caleb, a strong elderly Israelite warrior looking toward hill country of Hebron',
     'ot-rahab': 'Rahab, a woman at a window in a city wall tying a scarlet cord',
-    'ot-adam': 'Adam, a man tending a lush garden among animals, early morning light',
-    'ot-eve': 'Eve, a woman in a lush garden beside a fruit tree, thoughtful',
+    'ot-adam': 'Adam, a man modestly dressed in a simple tunic of animal skins tending a lush garden among animals, early morning light',
+    'ot-eve': 'Eve, a woman modestly dressed in a simple robe of animal skins in a lush garden beside a fruit tree, thoughtful',
     'ot-jonah': 'Jonah, a prophet sitting under a withering leafy vine overlooking a distant city',
     'ot-saul': 'King Saul, a tall troubled king in armor sitting alone in a tent',
     'ot-samson': 'Samson, a strong man with very long hair, standing between stone pillars',
@@ -166,6 +166,6 @@ module.exports = {
     'nt-onesimus': 'Onesimus, a young man holding a letter, returning home on a road',
     'nt-philemon': 'Philemon, a hospitable host welcoming guests into his house in Colossae',
     'nt-james-brother': 'James the brother of Jesus, a wise elder leading a council in Jerusalem',
-    'nt-simon-cyrene': 'Simon of Cyrene, a strong man carrying a heavy wooden beam',
+    'nt-simon-cyrene': 'Simon of Cyrene, a strong man carrying a heavy wooden beam on his shoulder, shown alone on a stone road, no other figure in focus',
   },
 };
